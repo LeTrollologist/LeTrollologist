@@ -16,6 +16,7 @@ through to the user-facing application.
 | [Statecraft](https://github.com/LeTrollologist/Statecraft) | Game inspection and simulation tooling | C# |
 | [Inkwell](https://github.com/LeTrollologist/Inkwell) | Local-first Markdown editor with optional AI assistance | Rust |
 | [Drumfire](https://github.com/LeTrollologist/Drumfire) | Simulation and adjudication tooling | Rust |
+| [pnwkit-rs]((https://github.com/LeTrollologist/pnwkit) | Rust API wrapper for PnW (Fork)  | Rust |
 
 ## Development Principles
 
