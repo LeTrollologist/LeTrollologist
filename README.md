@@ -6,6 +6,10 @@ local-first desktop software, graphics, and simulation.
 I build software from the underlying engine and architecture
 through to the user-facing application.
 
+## Update
+
+> I am currently taking a break from pretty much all of my projects for the next week or two to focus on work, and preparing for the holidays. I apologize for any inconveniences that may arise from this, or the lack of updates. Enjoy your holidays.
+
 ## Current Projects
 
 | Project | Description | Language |
