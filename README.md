@@ -8,7 +8,7 @@ through to the user-facing application.
 
 ## Update
 
-> I am currently taking a break from pretty much all of my projects for the next week or two to focus on work, and preparing for the holidays. I apologize for any inconveniences that may arise from this, or the lack of updates. Enjoy your holidays. In free time I will release updates when possible, or for unreleased, completed projects/updates that I haven't released yet.
+> Taking a slight break for the next two-four weeks. I apologize for any inconveniences that may arise from this, or the lack of updates. I will release updates when possible and look to releasing some of the completed projects/updates that I haven't gotten around to yet.
 
 ## Current Projects
 
